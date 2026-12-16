@@ -1,0 +1,11 @@
+diff --git a/app/app.go b/app/app.go
+--- a/app/app.go
++++ b/app/app.go
+@@ -1273,6 +1273,7 @@ func (app *App) setAnteHandler(txConfig client.TxConfig, mempoolMaxTxs int, blac
+ 		ExtraDecorators:   []sdk.AnteDecorator{blockAddressDecorator},
+ 		PendingTxListener: app.onPendingTx,
+ 		AnteCache:         anteCache,
++		UnsafeUnorderedTx: true,
+ 		SenderCache:       app.senderCache,
+ 	}
+
